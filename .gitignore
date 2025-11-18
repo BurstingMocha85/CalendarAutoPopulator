@@ -1,0 +1,7 @@
+echo "token.json
+credentials.json
+excel_files/
+*.xlsx
+__pycache__/
+*.pyc
+.env" > .gitignore
